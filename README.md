@@ -1,1 +1,1 @@
-# m-todos-num-ricos-taller-regresi-n-interpolaci-n
+# metodos-numericos-taller-regresion-interpolacion
